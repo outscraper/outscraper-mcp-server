@@ -1,0 +1,30 @@
+{
+  "name": "outscraper-local-business-counts",
+  "displayName": "Local Business Counts by Outscraper",
+  "version": "1.0.0",
+  "description": "Estimate how many businesses in the Outscraper Business Catalog match a location, category and filters, and preview a small sample. Free, with no account or API key.",
+  "author": {
+    "name": "Outscraper",
+    "url": "https://outscraper.com/"
+  },
+  "homepage": "https://mcp.outscraper.com/",
+  "repository": "https://github.com/outscraper/outscraper-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "business data",
+    "local business",
+    "market sizing",
+    "google maps",
+    "lead research"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://mcp.outscraper.com/",
+  "supportUrl": "https://outscraper.com/contact-us/",
+  "privacyPolicyUrl": "https://outscraper.com/privacy-policy/",
+  "termsOfServiceUrl": "https://outscraper.com/terms-of-service/",
+  "network": {
+    "hosts": [
+      "api.outscraper.com"
+    ]
+  }
+}

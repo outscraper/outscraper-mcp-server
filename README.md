@@ -63,6 +63,17 @@ gemini extensions config outscraper "Outscraper API Key"
 
 Installing the extension does not authorize paid data requests. Start catalog discovery with a free masked preview, inspect the current service schema, and check `pricing_get` before running paid work within an agreed scope and budget. See [Tools and Workflows](#tools-and-workflows) below.
 
+### Claude Plugin: Local Business Counts by Outscraper
+
+[`plugins/outscraper-local-business-counts`](./plugins/outscraper-local-business-counts) is a free Claude plugin for the no-sign-in public catalog endpoint, `https://api.outscraper.com/public/mcp`. It adds one remote MCP server, `outscraper-public`, with the read-only `estimate_businesses` and `preview_businesses` tools, and a skill that tells Claude how to turn a request into catalog filters and report the estimate. It needs no account or API key and cannot reach paid tools.
+
+```text
+/plugin marketplace add outscraper/outscraper-mcp-server
+/plugin install outscraper-local-business-counts@outscraper
+```
+
+On claude.ai or in Cowork, add the marketplace `outscraper/outscraper-mcp-server` under **Customize > Plugins > Add > Add marketplace**. See the [plugin README](./plugins/outscraper-local-business-counts/README.md) for what it sends and its limits.
+
 ### Grok Build Plugin
 
 This repository is also an official [Grok Build plugin](https://docs.x.ai/build/features/skills-plugins-marketplaces). It adds one MCP server, `outscraper`, through the pinned `outscraper-mcp@0.3.0` Node bridge. Requires Node.js 20 or newer, npm/`npx` on your `PATH`, and an [Outscraper account API key](https://app.outscraper.com/api-key).
