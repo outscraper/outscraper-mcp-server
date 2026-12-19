@@ -46,7 +46,7 @@ When you ask a question, Claude sends the filters it builds from your request (f
 
 The Outscraper Business Catalog holds business listing information: business names, categories, general location, ratings and review counts, and whether a phone number or website is listed. This plugin never returns phone numbers, email addresses, website addresses, owner or employee names, exact addresses or coordinates, so it cannot be used to look up a person's contact details.
 
-If your business or personal information appears in the catalog and you want it corrected or removed, contact Outscraper through [outscraper.com/contact-us](https://outscraper.com/contact-us/) with the business name and location.
+If your business or personal information appears in the catalog and you want it removed, use Outscraper's request form at [outscraper.com/do-not-sell-my-personal-information](https://outscraper.com/do-not-sell-my-personal-information/) or email support@outscraper.com with the business name and location.
 
 ## Support
 
