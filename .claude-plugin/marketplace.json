@@ -1,0 +1,17 @@
+{
+  "name": "outscraper",
+  "description": "Official Outscraper plugins for Claude.",
+  "owner": {
+    "name": "Outscraper",
+    "email": "support@outscraper.com",
+    "url": "https://outscraper.com"
+  },
+  "plugins": [
+    {
+      "name": "outscraper-local-business-counts",
+      "source": "./plugins/outscraper-local-business-counts",
+      "description": "Free local business counts and small samples from the Outscraper Business Catalog. No account or API key.",
+      "category": "data"
+    }
+  ]
+}

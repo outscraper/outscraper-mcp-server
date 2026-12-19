@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "outscraper-public": {
+      "type": "http",
+      "url": "https://api.outscraper.com/public/mcp"
+    }
+  }
+}
