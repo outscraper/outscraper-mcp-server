@@ -42,7 +42,7 @@ Lead with the number and say what was counted:
 > **About 1,108 dentists** in Boston, MA (United States). Filters: category dentist. Source: Outscraper Business Catalog.
 
 - Report `total_estimated` as an estimate. Show a numeric `0` as zero. Show `null` as **estimate unavailable**, never as zero.
-- Say once that the count is catalog coverage and can differ from live Google Maps listings.
+- Say once that the count is catalog coverage and can differ from current listings.
 - For a preview, list only the fields the tool returned (such as name, category, general location, rating, review count, and whether a phone or website is listed). Say how many examples are shown and that they are a sample, not the total. `more_available` means more matches exist; it is not a count.
 - Never invent a count, a business, or a field the tools did not return. Never try to reconstruct masked or omitted values.
 

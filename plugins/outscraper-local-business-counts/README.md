@@ -34,13 +34,19 @@ You can filter by country, state, city, county, postal code, business category, 
 
 ## What it does not do
 
-The counts come from the Outscraper Business Catalog. They can lag behind live Google Maps listings, and they are not a guarantee of how many records a scrape would return. An unavailable estimate is reported as unavailable, never as zero.
+The counts come from the Outscraper Business Catalog. They are a stored snapshot, so they can lag behind current listings, and they are not a guarantee of how many records any other Outscraper service would return. An unavailable estimate is reported as unavailable, never as zero.
 
-The public tools do not return phone numbers, website addresses, emails, owner contacts, exact addresses or coordinates. They do not export full lists, run live Google Maps scrapes, or use paid Outscraper services. Full records and the other Outscraper services require an Outscraper account and are not part of this plugin.
+The public tools do not return phone numbers, website addresses, emails, owner contacts, exact addresses or coordinates. They do not export full lists, run live scraping, or use paid Outscraper services. Full records and the other Outscraper services require an Outscraper account and are not part of this plugin.
 
 ## Data
 
 When you ask a question, Claude sends the filters it builds from your request (for example the category, location and rating threshold) to `api.outscraper.com`. Outscraper returns the estimate or sample. The plugin sends no account details, files or conversation history, and it stores nothing on your computer. Outscraper's handling of requests is covered by its [privacy policy](https://outscraper.com/privacy-policy/).
+
+## Data sources and removal
+
+The Outscraper Business Catalog holds business listing information: business names, categories, general location, ratings and review counts, and whether a phone number or website is listed. This plugin never returns phone numbers, email addresses, website addresses, owner or employee names, exact addresses or coordinates, so it cannot be used to look up a person's contact details.
+
+If your business or personal information appears in the catalog and you want it corrected or removed, contact Outscraper through [outscraper.com/contact-us](https://outscraper.com/contact-us/) with the business name and location.
 
 ## Support
 
