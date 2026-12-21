@@ -44,9 +44,9 @@ When you ask a question, Claude sends the filters it builds from your request (f
 
 ## Data sources and removal
 
-Outscraper aggregates publicly available information from many public sources, such as Google Maps, Yelp, Facebook, open map data and business websites. Users choose which sources to query and what to retrieve, and the service returns the information as it appears at the source, without alteration. Users are solely responsible for their use of the service and of any information obtained through it, including ensuring they have a lawful basis for any processing of personal data. Outscraper does not provide legal advice and makes no representation that any particular use complies with the GDPR or any other law. Questions or requests about personal data, including removal requests, can be sent to support@outscraper.com. See our [Privacy Policy](https://outscraper.com/privacy-policy/), [Terms of Service](https://outscraper.com/terms-of-service/) and [GDPR Information](https://outscraper.com/gdpr-information/).
+Outscraper aggregates publicly available information from many public sources, such as Google Maps, Yelp, Facebook, open map data and business websites. Users are solely responsible for their use of the service and of any information obtained through it, including ensuring they have a lawful basis for any processing of personal data. Outscraper does not provide legal advice and makes no representation that any particular use complies with the GDPR or any other law. Questions or requests about personal data, including removal requests, can be sent to support@outscraper.com. See our [Privacy Policy](https://outscraper.com/privacy-policy/), [Terms of Service](https://outscraper.com/terms-of-service/) and [GDPR Information](https://outscraper.com/gdpr-information/).
 
-This plugin reads Outscraper's stored Business Catalog. It returns estimated counts and samples of up to 10 businesses with name, category, general location, rating, review count, and whether a phone number or website is listed.
+This plugin only reads Outscraper's stored Business Catalog; it does not call Outscraper's scraping or enrichment services. It returns estimated counts and samples of up to 10 businesses with name, category, general location, rating, review count, and whether a phone number or website is listed.
 
 ## Support
 
