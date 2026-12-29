@@ -12,6 +12,12 @@
       "source": "./plugins/outscraper-local-business-counts",
       "description": "Free local business counts and small samples from the Outscraper Business Catalog. No account or API key.",
       "category": "data"
+    },
+    {
+      "name": "outscraper-enrichment",
+      "source": "./plugins/outscraper-enrichment",
+      "description": "Look up company size, industry and revenue from company domains, and check whether email addresses and phone numbers are valid, with your Outscraper account.",
+      "category": "data"
     }
   ]
 }
