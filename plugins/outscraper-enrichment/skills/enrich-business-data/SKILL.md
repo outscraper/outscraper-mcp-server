@@ -11,14 +11,14 @@ The `outscraper-enrichment` connector has six tools. They run on the user's Outs
 
 | Tool | Use it for | Arguments | Cost |
 | --- | --- | --- | --- |
-| `company_insights` | Company size, industry, revenue, founding year | `query`: company domains or URLs | Paid |
+| `company_insights` | Company size, industry, revenue, founding year | `query`: company domains or website addresses | Paid |
 | `emails_validator` | Whether emails are valid and likely deliverable | `query`: email addresses | Paid |
 | `phones_enricher` | Carrier name and line type of phone numbers | `query`: international phone numbers | Paid |
 | `pricing_get` | Rates, free allowance and cost estimate for one service | `service_id` (a paid tool's name), optional `quantity` | Free |
-| `balance_get` | Account balance and billing link | none | Free |
+| `balance_get` | Account balance and billing page | none | Free |
 | `requests_get` | Status and results of a request | `id`, optional `cursor`, `limit` (1 to 100, default 50) | Free |
 
-If these tools are missing, ask the user to connect Business Enrichment by Outscraper and sign in. Never ask for a password or API key in the chat.
+If these tools are missing, ask the user to connect Business Enrichment by Outscraper and sign in. Never ask for sign-in details in the chat.
 
 ## 1. Decide which checks to run
 
@@ -29,10 +29,10 @@ If these tools are missing, ask the user to connect Business Enrichment by Outsc
 ## 2. Prepare the list
 
 1. Read the pasted text, table or file, and find the domain, email and phone columns. A row can have several values or none. Give each row a number, so results can be put back in the right place.
-2. Use only values the user supplied. Never guess a domain from a company name or an email from a person's name. If a row has a work email but no domain, you may offer to use the email's domain. Don't offer this for personal mail providers such as gmail.com or outlook.com.
+2. Use only values the user supplied. Never guess a domain from a company name or an email from a person's name. If a row has a work email but no domain, you may offer to use the email's domain. Don't offer this for personal mail providers such as Gmail or Outlook.
 3. Clean the values:
-   - **Domains:** trim spaces and lowercase. Treat `https://www.example.com/about` and `example.com` as one company, and send `example.com`. Keep other subdomains as given.
-   - **Emails:** trim spaces and remove `mailto:`. Set aside values that are clearly not an email address, such as one with no `@`, and list them as **not checked: badly formed**.
+   - **Domains:** trim spaces and lowercase. If a value is a full website address, send only its domain, without the part before the domain, a leading "www" or the page path. Two addresses with the same domain are one company. Keep other subdomains as given.
+   - **Emails:** trim spaces and remove any mail prefix in front of the address. Set aside values that are clearly not an email address, such as one with no `@`, and list them as **not checked: badly formed**.
    - **Phones:** write them in international format, such as `+1 281 236 8208`. Use a country column or the user's own words for the country code. If the country is unclear, ask once for the whole list. Don't assume one.
 4. Send each distinct value once, even if several rows share it. Copy its result to all of those rows.
 
@@ -107,4 +107,4 @@ It works on values the user already has. It does not find new companies, people,
 - **Invalid input:** fix the value, and quote again if the number of values changed. Don't repeat an unchanged call.
 - **Timeout or unclear failure on a paid tool:** don't retry automatically, because the first call may have run and been charged. If you have its request ID, check that. If not, tell the user and ask before running it again.
 - **One check fails:** report the checks that worked, and say which one didn't.
-- **Not enough balance:** say so and share the billing link from `balance_get`.
+- **Not enough balance:** say so and share the billing page from `balance_get`.
