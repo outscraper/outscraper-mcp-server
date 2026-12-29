@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "outscraper-enrichment": {
+      "type": "http",
+      "url": "https://api.outscraper.com/enrichment/mcp"
+    }
+  }
+}
