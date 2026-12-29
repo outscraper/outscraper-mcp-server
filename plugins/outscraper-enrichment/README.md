@@ -17,6 +17,8 @@ The connector has six tools:
 - **Phone check (paid):** `phones_enricher` checks international phone numbers you supply and looks up their carrier and line type.
 - **Pricing and account (free):** `pricing_get` shows rates and a cost estimate, `balance_get` shows your account balance, and `requests_get` reads the results of a request.
 
+The plugin also includes a skill, `enrich-business-data`, that tells Claude which tool to use, when to check the price and ask you, and how to report results.
+
 The paid tools run as requests on your Outscraper account. Claude checks the price with `pricing_get` and asks you before it spends.
 
 ## Example prompts
