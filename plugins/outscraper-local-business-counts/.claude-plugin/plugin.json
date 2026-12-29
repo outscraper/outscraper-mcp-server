@@ -20,10 +20,5 @@
   "documentationUrl": "https://mcp.outscraper.com/",
   "supportUrl": "https://outscraper.com/contact-us/",
   "privacyPolicyUrl": "https://outscraper.com/privacy-policy/",
-  "termsOfServiceUrl": "https://outscraper.com/terms-of-service/",
-  "network": {
-    "hosts": [
-      "api.outscraper.com"
-    ]
-  }
+  "termsOfServiceUrl": "https://outscraper.com/terms-of-service/"
 }
