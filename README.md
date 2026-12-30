@@ -1,6 +1,7 @@
 # Outscraper MCP — Node Bridge
 
 [![Outscraper MCP server](https://glama.ai/mcp/servers/outscraper/outscraper-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/outscraper/outscraper-mcp-server)
+[![AllMCPs Verified](https://allmcps.com/api/badge/outscraper-mcp-server)](https://allmcps.com/mcp/outscraper-mcp-server?verify=ac7e670f-fcbd-4238-95c5-0d2707b04b76)
 
 > Most users can connect directly through our hosted MCP at [mcp.outscraper.com](https://mcp.outscraper.com/). This package provides a Node bridge for clients that require a local MCP process.
 
